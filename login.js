@@ -6,4 +6,4 @@ function login(username, password) {
     }
 }
 
-console.log(login("admin", "123"));
+console.log(login("admin", "1234"));
